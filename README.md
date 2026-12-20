@@ -25,7 +25,7 @@ I study how to learn from limited data and carry models over to new domains, wit
 
 | Paper | Result |
 |---|---|
-| [DATE: Domain-Aware Transformer Ensembles for Extremism Detection](https://zulqarnainali.com/#research) · *Scientific Reports, 2026* | 0.843 test accuracy, Kaggle 1st place (tied, of 164 teams) |
+| [DATE: Domain-Aware Transformer Ensembles for Extremism Detection](https://zulqarnainali.com/#research) · *Scientific Reports, 2026* | 0.843 test accuracy, Kaggle 1st place of 164 teams |
 | [Does Unpaired 3D CT Context Help Few-Shot Pathology?](https://zulqarnainali.com/#research) · *Frontiers in Medicine, 2026* | 94.0% balanced accuracy; CT context added nothing |
 | [CatBoost for Aerosol Optical Depth from Sentinel-2](https://zulqarnainali.com/#research) · *Acceleron Aerospace Journal, 2025* | Pearson r = 0.964 over 200-fold CV |
 | [Auditing Radar Ghost Labels](https://zulqarnainali.com/#research) · *Preprint, 2026* | Removes 45% of ghost detections, real-object loss under 5% |
